@@ -1,0 +1,4 @@
+build/
+.meson*
+*.o
+*.so
